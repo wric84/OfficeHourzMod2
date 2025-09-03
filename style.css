@@ -1,0 +1,70 @@
+body{
+     background-color: antiquewhite;
+     font-family: 'Courier New', Courier, monospace;
+}
+
+header{
+    background-color: cadetblue;
+
+}
+
+nav ul{
+ display: flex;
+ justify-content: space-around;
+ 
+}
+  
+
+article{
+    background-color: azure;
+    border: 1px solid black;
+    border-radius: 8px;
+    padding: 10px;
+    margin: 5px;
+}
+
+form{
+    display: flex;
+    flex-direction: column;
+
+}
+
+footer{
+    text-align: center;
+    background-color: cadetblue;
+    color: white;
+
+
+}
+button{
+    background-color: rgba(40, 40, 241, 0.73);
+    color: white;
+    padding: 10px;
+    border-radius: 4px;
+    margin: 10px;
+}
+button:hover{
+    background-color: gold;
+}
+#servicesGrid{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+}
+
+@media(max-width: 600px){
+    nav ul {
+        flex-direction: column;
+    }
+    nav a {
+        font-size: x-small;
+    }
+}
+
+@media(max-width: 800px){
+    nav ul {
+        flex-direction: column;
+    }
+    nav a {
+        font-size: xx-large;
+    }
+}
